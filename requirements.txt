@@ -1,0 +1,8 @@
+jupyterlab
+pycryptodomex
+nltk
+lorem
+pandas
+tensorflow
+torch
+scikit-learn
